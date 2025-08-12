@@ -1,0 +1,629 @@
+/* General */
+/* Establece márgenes y relleno a cero y utiliza "border-box" para calcular el tamaño incluyendo bordes y relleno. */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Estilo global para el cuerpo del documento */
+body {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: #ffc8d5;
+    /* Establece el color del texto en blanco. */
+    line-height: 1.6;
+    /* Mejora la legibilidad al establecer la altura de línea. */
+    background: url('fondo.jpg') no-repeat center center fixed;
+    /* Imagen de fondo centrada y fija. */
+    background-size: cover;
+    /* Asegura que la imagen de fondo cubra todo el espacio. */
+    overflow-x: hidden;
+    /* Previene el desplazamiento horizontal. */
+}
+
+/* Estilo del encabezado */
+header {
+    position: fixed;
+    /* Hace que el encabezado permanezca visible al hacer scroll. */
+    top: 0;
+    /* Lo posiciona en la parte superior de la página. */
+    width: 100%;
+    /* Abarca todo el ancho de la ventana. */
+    background-color: rgba(119, 20, 41, 0.9);
+    /* Fondo semitransparente para contraste. */
+    padding: 10px 20px;
+    /* Espaciado interno para los elementos del encabezado. */
+    display: flex;
+    /* Utiliza diseño flexible para organizar los elementos horizontalmente. */
+    
+    /* Distribuye los elementos en extremos opuestos. */
+    align-items: center;
+    /* Alinea verticalmente los elementos del encabezado. */
+    z-index: 1000;
+    /* Asegura que el encabezado esté siempre encima de otros elementos. */
+}
+
+/* Estilo del título en el encabezado */
+header h1 {
+    font-size: 1.8em;
+    /* Tamaño del texto del título. */
+    color: #e6dada;
+    /* Azul claro para resaltar el título. */
+    text-shadow: 2px 2px 5px rgba(26, 1, 1, 0.743);
+}
+
+/* Navegación dentro del encabezado */
+header nav ul {
+    list-style: none;
+    /* Elimina los puntos de lista predeterminados. */
+    display: flex;
+    /* Muestra los elementos de la lista en una fila. */
+    gap: 20px;
+    /* Espaciado entre los elementos de la lista. */
+}
+
+/* Estilo de los enlaces de la barra de navegación */
+header nav ul li a {
+    font-size: 1.2em;
+    text-decoration: none;
+    /* Elimina el subrayado predeterminado de los enlaces. */
+    color: #ffffff;
+    /* Color de texto blanco. */
+    font-weight: bold;
+    /* Resalta los enlaces con texto en negrita. */
+    text-shadow: 2px 2px 5px rgba(29, 1, 1, 0.589);
+    padding: 5px 10px;
+    /* Espaciado interno en los enlaces. */
+    border-radius: 4px;
+    /* Bordes redondeados para los enlaces. */
+    transition: background-color 0.7s;
+    /* Suaviza el cambio de color de fondo (opcional). */
+}
+
+/* Efecto al pasar el cursor sobre los enlaces */
+header nav ul li a:hover {
+    background-color: #6e0c2db4;
+    /* Fondo azul claro al pasar el cursor. */
+    color: #b47388;
+    /* Cambia el color del texto a negro. */
+}
+
+/* Espaciado superior para evitar solapamiento con el encabezado fijo */
+main {
+    padding-top: 80px;
+    /* Ajusta el contenido para que no quede cubierto. */
+}
+
+/* Sección de contenido */
+section {
+    min-height: 100vh;
+    /* Cada sección ocupa al menos el 100% de la altura de la ventana. */
+    padding: 60px 20px;
+    /* Espaciado interno para el contenido. */
+    text-align: center;
+    /* Centra el texto. */
+    background-color: rgba(179, 102, 128, 0.35);
+    /* Fondo semitransparente para legibilidad. */
+    margin-bottom: 20px;
+    /* Espaciado entre secciones. */
+}
+
+/* Títulos dentro de las secciones */
+section h2 {
+    font-size: 2.5em;
+    /* Tamaño grande para destacar títulos. */
+    margin-bottom: 20px;
+    /* Espaciado inferior para separación del texto. */
+    color: #ffd2ddde;
+    /* para los títulos. */
+    text-shadow: 2px 2px 5px rgba(57, 1, 12, 0.826);
+}
+
+/* Texto y listas dentro de las secciones */
+section p,
+section ul {
+    font-size: 1.2em;
+    /* Tamaño más grande para mejorar legibilidad. */
+    margin: 10px 0;
+    /* Espaciado superior e inferior. */
+
+}
+
+#inicio {
+    background-image: url(flores.jpg);
+    background-size: cover;
+    padding: 90px;
+    font-style: italic;
+}
+
+
+#inicio {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    height: 120px;
+    padding-right: 150px;
+}
+
+
+#cuidados {
+    align-items: center;
+    text-align: center;
+    font-style: italic;
+    justify-content: center;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+
+#cuidados .subcontainer {
+
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    flex-direction: row;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+
+}
+
+#cuidados .tarjeta {
+
+    max-width: 350px;
+    min-width: 350px;
+    max-height: 350px;
+    min-height: 350px;
+}
+
+#cuidados .titulin {
+    border-color: #870026d3;
+    border-style: solid;
+    color: rgb(150, 53, 90);
+    padding: 12px;
+    font-size: 1.5rem;
+    margin-bottom: 5px;
+}
+
+
+#cuidados .textito {
+    border-style: solid;
+    color: #912247;
+    text-align: center;
+    font-size: 1rem;
+}
+
+.textito {
+    background-color: rgba(255, 220, 233, 0.661); 
+    border-radius: 5px;
+    font-style: italic;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+
+}
+
+.textito:hover {
+    background-color: rgba(221, 175, 185, 0.9);
+}
+
+.titulin {
+    background-color: rgba(255, 220, 233, 0.661); 
+    font-style: italic;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+
+}
+
+.titulin:hover {
+    background-color: rgba(221, 175, 185, 0.9);
+}
+
+.lista {
+    margin: auto;
+    max-width: 80%;
+}
+
+
+#cuidados .imagen img {
+    max-width: 400px;
+    max-height: 400px;
+}
+
+#ocasiones-especiales {
+    display: grid;
+    align-items: baseline;
+}
+
+.carousel {
+    max-width: 90%;
+    /* Limita el ancho máximo */
+}
+
+#catalogo .subcontainer {
+    display: flex;
+    gap: 25px;
+    /* más separación entre columnas */
+    flex-wrap: wrap;
+    margin-bottom: 25px;
+    /* más espacio entre filas */
+    flex-direction: column;
+}
+
+#catalogo .container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+
+
+}
+
+/* cosito vino alineado con la imagen */
+#catalogo .subcontainer .item {
+    flex: none;
+    width: 320px;
+    padding: 16px 24px;
+    text-align: center;
+    background-color: #5a01199c;
+    border-radius: 8px;
+    color: #ffffff;
+    font-weight: 500;
+    font-size: 20px;
+    font-style: italic;
+    border-color: #ccc;
+    text-shadow: 2px 2px 5px rgba(241, 154, 154, 0.589);
+    box-shadow: 0 6px 16px rgba(118, 11, 45, 0.418);
+    transition: transform 0.4s ease;
+    margin: 0;
+}
+
+#catalogo .subcontainer .item:hover {
+    transform: scale(1.09);
+}
+
+#catalogo .subcontainer img {
+    width: 320px;
+    height: auto;
+    background: linear-gradient(to right, rgb(159, 5, 69), rgba(174, 0, 41, 0.786));
+    padding: 6px;
+    border-radius: 0;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+    transition: transform 0.4s ease;
+    margin: 0;
+
+}
+
+#catalogo .subcontainer img:hover {
+    transform: scale(1.09);
+}
+
+
+#contacto {
+    background-image: url(fondo.jpg);
+    background-size: cover;
+    display: flex;
+    gap: 100px;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    overflow: auto;
+
+}
+
+
+
+/* Contenedor del formulario */
+.form-container {
+    width: 100%;
+    /* Ocupa el 100% del ancho disponible. */
+    max-width: 400px;
+    /* Limita el ancho máximo del formulario. */
+    background-color: #ffffff;
+    /* Fondo blanco para contraste. */
+    padding: 20px;
+    /* Espaciado interno del formulario. */
+    border-style: double;
+    border-radius: 8px;
+    /* Bordes redondeados para un diseño más agradable. */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.223);
+    /* Sombra para dar profundidad. */
+}
+
+/* Título del formulario */
+.form-container h2 {
+    text-align: center;
+    /* Centra el texto del título. */
+    text-shadow: none;
+    color: #580f27ec;
+    /* Azul oscuro para resaltar. */
+    margin-bottom: 20px;
+    /* Espaciado inferior para separar del formulario. */
+}
+
+/* Campos del formulario */
+.form-container input,
+.form-container textarea {
+    width: 100%;
+    /* Ocupa todo el ancho del contenedor. */
+    padding: 10px;
+    /* Espaciado interno para comodidad al escribir. */
+    margin-bottom: 15px;
+    /* Espaciado inferior entre los campos. */
+    border: 1px solid #ccc;
+    /* Borde gris claro. */
+    border-radius: 5px;
+    /* Bordes redondeados. */
+    font-size: 16px;
+    /* Tamaño de texto estándar. */
+}
+
+/* Botón de envío del formulario */
+.form-container button {
+    width: 100%;
+    /* Ocupa todo el ancho disponible. */
+    padding: 10px;
+    /* Espaciado interno. */
+    background-color: #4e0d1fec;
+    /* Fondo oscuro. */
+    color: #ffffff;
+    /* Texto blanco. */
+    font-size: 16px;
+    /* Tamaño del texto del botón. */
+    border: none;
+    /* Sin borde adicional. */
+    border-radius: 5px;
+    /* Bordes redondeados. */
+    cursor: pointer;
+    /* Cambia el cursor al pasar sobre el botón. */
+    transition: background-color 0.3s ease;
+    /* Transición suave al cambiar el color. */
+}
+
+/* Efecto al pasar el cursor sobre el botón */
+.form-container button:hover {
+    background-color: #81143ad4;
+    /* Azul más oscuro al pasar el cursor. */
+}
+
+/* fila: sin sombra, sin fondo de “cuadro” */
+/* Centra los elementos en cada fila */
+/* Centra filas con mayor separación horizontal y vertical */
+.entrada p {
+    font-size: 18px;
+    text-align: center;
+    max-width: 400px;
+}
+
+.entrada h2 {
+    font-size: 60px;
+    font-weight: bold;
+    color: #9b0b4e;
+    text-shadow:
+        1px 1px 0 #ffcece,
+        2px 2px 0 #e397a9,
+        3px 3px 0 #fffbe7;
+}
+
+.map {
+    justify-content: center;
+    text-align: center;
+    display: block;
+    height: 470px;
+    padding: 10px;
+    background: rgb(225, 124, 158);
+    border-radius: 0;
+    box-shadow: 0 20px 20px rgba(13, 13, 13, 0.679);
+    margin: 0;
+}
+
+
+
+
+/* Pie de página */
+footer {
+    text-align: center;
+    /* Centra el texto. */
+    padding: 30px;
+    /* Espaciado interno. */
+    background-color: rgba(119, 20, 41, 0.9);
+    /* Fondo semitransparente. */
+    position: relative;
+    /* Permite posicionarlo según el flujo normal del documento. */
+    color: #ffffff;
+    /* Texto blanco. */
+    font-size: 0.9em;
+    /* Texto más pequeño para el pie. */
+}
+
+/* ========================
+   Diseño responsive
+   ======================== */
+
+/* Para tablets y pantallas medianas */
+@media (max-width: 768px) {
+
+     header {
+        padding: 10px;
+        /* Reduce el espacio interno del encabezado para optimizar el espacio disponible. */
+        position: fixed;
+        /* Hace que el encabezado permanezca visible al hacer scroll. */
+        top: 0;
+        /* Lo posiciona en la parte superior de la página. */
+        width: 100%;
+    }
+    
+    header h1 {
+        font-size: 1.5em;
+        /* Reduce el tamaño del título en tablets y pantallas medianas. */
+    }
+
+    header nav ul {
+        flex-direction: row;
+        /* Apila los enlaces del menú verticalmente en lugar de en una fila. */
+        gap: 10px;
+        /* Disminuye el espacio entre enlaces para ajustarse mejor al tamaño de pantalla. */
+    }
+
+    section h2 {
+        font-size: 2.5em;
+        /* Reduce ligeramente el tamaño de los títulos en secciones para mejor legibilidad. */
+    }
+    
+    section h2 {
+        text-align: center;
+    }
+
+    #inicio {
+        min-width: 100px;
+        background: url('background.jpg') no-repeat center center fixed;
+        min-height: 60vh;
+        padding-top: 215px;
+       
+    }
+
+    #cuidados .imagen img {
+        max-width: 300px;
+        max-height: 300px;
+    }
+
+    #cuidados .tarjeta {
+        max-width: 300px;
+        max-height: 300px;
+
+    }
+
+    #ocasiones-especiales .carousel {
+      margin: auto;
+      max-width: 450px;
+    }
+    #catalogo .container {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    #contacto {
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .form-container .map {
+        max-width: 280px;
+    }
+
+    .entrada h2 {
+        font-size: 3.4em;
+        align-items: center;
+    }
+
+    iframe {
+        width: 480px;
+    }
+
+    footer {
+        font-size: 1.1em;
+        /* Reduce el tamaño del texto en el pie de página para pantallas pequeñas. */
+    }
+
+
+}
+
+/* Para móviles y pantallas pequeñas */
+@media (max-width: 480px) {
+    header {
+        display: block;
+        padding: 10px;
+        /* Reduce el espacio interno del encabezado para optimizar el espacio disponible. */
+        position: fixed;
+        /* Hace que el encabezado permanezca visible al hacer scroll. */
+        top: 0;
+        /* Lo posiciona en la parte superior de la página. */
+        width: 100%;
+    }
+
+    header h1 {
+        font-size: 1.5em;
+        /* Reduce el tamaño del título aún más para pantallas más pequeñas. */
+        text-align: center;
+    }
+
+    header nav ul {
+        display: block;
+        flex-direction: column;
+        gap: 8px;
+        width: 100%;
+    }
+
+    header nav ul li a{
+        font-size: 17px;
+    }
+
+    section {
+        padding: 40px 10px;
+        /* Ajusta el relleno de las secciones para aprovechar mejor el espacio. */
+    }
+
+    section h2 {
+        text-align: center;
+    }
+
+    #inicio {
+        min-width: 100px;
+        background: url('background.jpg') no-repeat center center fixed;
+        min-height: 60vh;
+        padding-top: 215px;
+       
+    }
+    #cuidados .imagen img {
+        max-width: 300px;
+        max-height: 300px;
+    }
+
+    #cuidados .tarjeta {
+        max-width: 300px;
+        max-height: 300px;
+
+    }
+
+    #ocasiones-especiales .carousel {
+      margin: auto;
+      width: 360px;
+    }
+
+    #catalogo .container {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+    #contacto {
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .form-container .map {
+        max-width: 280px;
+    }
+
+    .entrada h2 {
+        font-size: 3.4em;
+        align-items: center;
+    }
+
+    iframe {
+        max-width: 300px;
+    }
+
+    footer {
+        font-size: 0.8em;
+        /* Reduce el tamaño del texto en el pie de página para pantallas pequeñas. */
+    }
+
+
+
+    }
+
+}
